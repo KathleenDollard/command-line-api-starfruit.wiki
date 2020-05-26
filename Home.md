@@ -10,17 +10,23 @@ The code that does the work to understand your model based on a set of rules. Ha
 
 ## Maker
 
-The code that does the work to create a System.CommandLine parser from your model. We anticipate at least one more technology specific variation to support source generation for 
+The code that does the work to create a System.CommandLine parser from your model. We anticipate at least one more technology specific variation to support source generation for design time CLI definitions. 
 
 ## Model
 
-
-
+The model describes your CLI and is the container for the results. 
 
 ## Strategy
 
+The group of instructions you need to interpret your model. These are organized in `RuleSet`s for specific tasks. 
+
 ## RuleSet
+
+The rules for accomplishing a specific task classifying symbols, defining command details, defining argument details, defining option details and defining option argument details. Command arguments and options arguments might later be combined. 
 
 ## RuleGroup
 
+For each thing the `RuleSet` needs, such as the Name or Description, there is a strongly typed group of rules. Each of these require a set of operations defined in one of the `IRulexxx` interfaces, such as `IRuleGetValue<string>`. 
+
 ## Rule
+
