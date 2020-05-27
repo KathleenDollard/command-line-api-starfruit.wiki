@@ -32,5 +32,9 @@ For each thing the `RuleSet` needs, such as the Name or Description, there is a 
 
 The code that defines data retrieval from a model. For example, a rule could be to retrieve a value from an attribute or munge a name by removing a suffix. Rules receive a set of traits for each item being evaluated. Traits are technology independent, although they are supplied by technology dependent code.  
 
+## Candidate
+
+Source item wrapped in an instance that also includes a collection of extracted traits and a Name property. 
+
 ## Traits
 
