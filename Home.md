@@ -4,6 +4,8 @@
 
 StarFruit morphs your model into a System.CommandLine tree in two steps. First it interprets your model into an interim format. This keeps the concern of how to understand your model separate from concerns about how to create System.CommandLine classes. The set of Descriptors define Commands, Options, Arguments and SubCommands.
 
+The descriptor is a common format to contain the user's intent, regardless of what source was interpreted to understand that intent. 
+
 ## DescriptorMaker
 
 The code that does the work to understand your model based on a set of rules. Has a general base class that understands how to build descriptors, and a technology specific derived class that understands how to do things like retrieve an attribute. Examples of possible technology specific derived classes would be Reflection, Roslyn, and JSON. 
@@ -14,7 +16,7 @@ The code that does the work to create a System.CommandLine parser from your mode
 
 ## Model
 
-The model describes your CLI and is the container for the results. 
+The model describes your CLI and is the container for the results. This is the data source and can be in any format that there is a SpecificSourceMaker to interpret. C# code interpreted via either Reflection or Roslyn. 
 
 ## Strategy
 
