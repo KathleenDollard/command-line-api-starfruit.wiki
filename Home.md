@@ -32,7 +32,11 @@ For each thing the `RuleSet` needs, such as the Name or Description, there is a 
 
 ## Rule
 
-The code that defines data retrieval from a model. For example, a rule could be to retrieve a value from an attribute or munge a name by removing a suffix. Rules receive a set of traits for each item being evaluated. Traits are technology independent, although they are supplied by technology dependent code.  
+The code that defines data retrieval from a model. For example, a rule could be to retrieve a value from an attribute or munge a name by removing a suffix. Rules receive a set of traits for each item being evaluated. Traits are technology independent, although they are supplied by technology dependent code.
+
+## Abstract Rule
+
+Rules are implementation technology agnostic by design. But some rules are very dependent on implementation. For example, the DerivedFromRule would find derived types via Reflection, or Roslyn, or nested JSON entries, which are very different implementations. But it is not helpful for the CLI designer to be aware of who is implementing the rule, or to break rule portability across technology. Thus, abstract rules define the data that will be provided, but rely on a specific implementation. The derived rule class is switched in automatically during DescriptorMaker startup. 
 
 ## Candidate
 
