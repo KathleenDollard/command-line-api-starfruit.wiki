@@ -44,3 +44,4 @@ Source item wrapped in an instance that also includes a collection of extracted 
 
 ## Traits
 
+Traits are characteristics that can be used in rules. They follow generalized ideas - attributes for AttributeRules can be Reflection attributes, Roslyn syntax attributes, or JSON entries. The trait group incudes an IdentityWrapper for the name of the raw item. 
