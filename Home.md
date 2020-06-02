@@ -1,2 +1,2 @@
-[Glossary](Glossary)
-[Q&A](Questions)
+* [Glossary](Glossary)
+* [Q&A](Questions)
