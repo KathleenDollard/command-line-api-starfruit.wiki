@@ -7,3 +7,5 @@ See [Roles humans play](roles-humans-play) for information about roles mentioned
 ### Why are most things determined using Rules, but a few things like ArgumentType are not?
 
 ### Why are Options and Arguments determined without Rules, but SubCommands rely on rules?
+
+### Why isn't ArgumentType just a type?
